@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13203B"/>
+      <stop offset="100%" stop-color="#1E3563"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6B926"/>
+      <stop offset="100%" stop-color="#E08F00"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Outer subtle track ring -->
+  <circle cx="256" cy="256" r="144" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="26"/>
+  <!-- Active amber progress arc (approx 72%) -->
+  <path d="M 256 112 A 144 144 0 1 1 124 312" fill="none" stroke="url(#amber)" stroke-width="26" stroke-linecap="round"/>
+  <!-- Inner crisp focus ring -->
+  <circle cx="256" cy="256" r="76" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="14"/>
+  <!-- Check / forward momentum arrow mark -->
+  <path d="M 222 258 L 248 284 L 298 228" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Amber center start marker -->
+  <circle cx="256" cy="112" r="16" fill="#F6B926"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Exam Run",
+  "description": "Offline-first Android-ready study planner with daily focus timer, smart rescheduling, spaced-repetition mistake review, chapter tracking, and weekly reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

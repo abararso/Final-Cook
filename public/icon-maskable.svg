@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13203B"/>
+      <stop offset="100%" stop-color="#1E3563"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6B926"/>
+      <stop offset="100%" stop-color="#E08F00"/>
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed background for Android maskable cropping -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- Centered inside 72% safe zone -->
+  <g transform="translate(256 256) scale(0.74) translate(-256 -256)">
+    <circle cx="256" cy="256" r="144" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="28"/>
+    <path d="M 256 112 A 144 144 0 1 1 124 312" fill="none" stroke="url(#amber)" stroke-width="28" stroke-linecap="round"/>
+    <circle cx="256" cy="256" r="76" fill="none" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="14"/>
+    <path d="M 222 258 L 248 284 L 298 228" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="256" cy="112" r="18" fill="#F6B926"/>
+  </g>
+</svg>
